@@ -95,7 +95,8 @@ export const LinkGate = ({ onAccessGranted }: LinkGateProps) => {
           Le portail cloud mon.essensys.fr n&apos;est pas disponible pour ce type de gateway.
         </p>
         <p className="text-sm text-gray-500">
-          Utilisez l&apos;interface locale de votre armoire ou contactez le support Essensys.
+          Utilisez l&apos;interface locale de votre armoire ou contactez le support Essensys :{' '}
+          <a href="mailto:support@essensys.fr" className="text-essensys-primary font-medium">support@essensys.fr</a>.
         </p>
       </div>
     );
@@ -138,7 +139,10 @@ export const LinkGate = ({ onAccessGranted }: LinkGateProps) => {
     return (
       <div className={box}>
         <h2 className="text-xl font-semibold">Demande refusée</h2>
-        <p className="text-gray-600">Contactez le support Essensys pour plus d&apos;informations.</p>
+        <p className="text-gray-600">
+          Contactez le support Essensys pour plus d&apos;informations :{' '}
+          <a href="mailto:support@essensys.fr" className="text-essensys-primary font-medium">support@essensys.fr</a>.
+        </p>
       </div>
     );
   }
